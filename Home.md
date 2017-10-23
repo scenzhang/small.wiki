@@ -1,6 +1,6 @@
 Welcome to the small wiki!
 # Small Proposal
-[Small Heroku] (https://github.com/scenzhang/small/wiki) 
+[Small Heroku](https://github.com/scenzhang/small/wiki) 
 
 * [[MVP list|mvp-list]]
 * [[Wireframes|wireframes]]
