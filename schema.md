@@ -1,7 +1,6 @@
 # Users
 *  int id not null
 *  string name not null
-*  string avatar_url not null
 *  string email not null
 *  string session_token not null
 *  string password_digest not null
