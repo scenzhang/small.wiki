@@ -17,7 +17,7 @@
 ## API endpoints
 ### `users`
 * `GET /api/users/` - get users for user search
-* `GET /api/users/:userId` - get full user information for user profile show
+* `GET /api/users/:userId` - get full user information for user profile show, including article/response ids
 * `POST /api/users` - sign up
 * `PATCH /api/users/:userId` - edit information
 * `DELETE /api/users/:userId` - delete account
@@ -29,17 +29,16 @@
 * `DELETE /api/articles/:articleId` - delete article
  ###
 ### `follows`
-* `POST /api/user:userId/follow` - follow a user
+* `POST /api/follows` - follow a user (current user id and followed user id sent in params)
 * `DELETE /api/follows/:followId` - unfollow
 ### `claps`
 * `POST /api/articles/:articleId/clap` - recommend an article
 * `DELETE /api/claps/:clapId` - unrecommend
 ### `topics`
-* `GET /api/articles/by_topic/:topicId` - get all articles for a topic
+* `GET /api/topics/:topicId - get ids for all articles for a topic
 * `GET /api/topics` - get all topics for suggesting tags on new article
 * `POST /api/topics` - new topic
 * `POST /api/topicTags` - new topic tag on article
 ### `bookmarks`
-* `GET /api/articles/bookmarked_by/:userId` - get all articles bookmarked by user
 * `POST /api/bookmarks` - bookmark an article
 * `DELETE /api/bookmarks/:bookmarkId` - unbookmark 
